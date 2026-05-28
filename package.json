@@ -1,0 +1,27 @@
+{
+  "name": "@makepay/roblox",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Roblox/Luau server module and backend relay for MakePay payment links.",
+  "license": "MIT",
+  "homepage": "https://github.com/makecryptoio/makepay-roblox",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/makecryptoio/makepay-roblox.git"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs && node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "roblox",
+    "luau",
+    "makepay",
+    "payments",
+    "games"
+  ]
+}
+
